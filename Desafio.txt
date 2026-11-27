@@ -1,0 +1,46 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 04 (20 QUESTÕES)
+Data: 27/11/2026, 16:25:59
+Acertos: 12 | Erros: 7 | Em branco: 1
+Aproveitamento: 60% • Pontuação: 1500 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: É o processo de descobrir, documentar e validar o que o sistema precisa fazer, garantindo que o produto atenda às necess
+Q02: [ACERTO] — 2. Verdadeiro ou Falso
+      Resposta dada: Verdadeiro
+Q03: [ERRO] — 3. Múltiplas Respostas
+      Resposta dada: O sistema deve responder em até 2 segundos. | O sistema deve funcionar em telas de 320px de largura.
+Q04: [ACERTO] — 4. Resposta Digitada
+      Resposta dada: moscow
+Q05: [ACERTO] — 5. Resposta Numérica
+      Resposta dada: 12
+Q06: [BRANCO] — 6. Ordenação
+Q07: [ACERTO] — 7. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q08: [ACERTO] — 8. Classificação
+      Resposta dada: "Checar se o requisito está cla..." → Verificação ✓ | "Confirmar se o requisito é tes..." → Verificação ✓ | "Confirmar s
+Q09: [ACERTO] — 9. Completar Lacunas
+      Resposta dada: rastreabilidade
+Q10: [ERRO] — 10. Hotspot
+      Resposta dada: Fluxo de Dados
+Q11: [ERRO] — 11. Caça ao Erro
+      Resposta dada: Linha 1: "MoSCoW é um método de priorização em quatro categorias...."
+Q12: [ERRO] — 12. Múltipla Escolha
+      Resposta dada: Só documentam ao final do projeto, depois que tudo está pronto.
+Q13: [ERRO] — 13. Múltiplas Respostas
+      Resposta dada: Manter documentação clara das decisões tomadas. | Compartilhar informações só quando o produto estiver finalizado.
+Q14: [ACERTO] — 14. Resposta Numérica
+      Resposta dada: 18
+Q15: [ACERTO] — 15. Verdadeiro ou Falso
+      Resposta dada: Verdadeiro
+Q16: [ACERTO] — 16. Múltipla Escolha
+      Resposta dada: Requisitos importantes ficam de fora e aparecem só no final, gerando retrabalho e risco de insatisfação.
+Q17: [ERRO] — 17. Associação
+      Resposta dada: Todos os 4 pares corretos — 1 erro(s)
+Q18: [ACERTO] — 18. Classificação
+      Resposta dada: "Descrição detalhada com priori..." → Documentação ✓ | "Histórico de versões e aprovaç..." → Documentação ✓ | "Wireframe
+Q19: [ACERTO] — 19. Caça ao Erro
+      Resposta dada: Linha 4: "A validação só precisa ocorrer depois que o sistema está 100..."
+Q20: [ERRO] — 20. Múltipla Escolha
+      Resposta dada: 'Fazer o sistema funcionar.'
+====================================================

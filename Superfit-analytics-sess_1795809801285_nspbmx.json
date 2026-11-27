@@ -1,0 +1,98 @@
+[
+  {
+    "sessao": "sess_1795809734638_qx0soo",
+    "tipo": "page_view",
+    "timestamp": 1795809734644,
+    "url": "file:///C:/Users/LabInfo/Downloads/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "IronFit Academia | Treine com orientação e evolução"
+    }
+  },
+  {
+    "sessao": "sess_1795809801285_nspbmx",
+    "tipo": "page_view",
+    "timestamp": 1795809801286,
+    "url": "file:///C:/Users/LabInfo/Desktop/ATV_04/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "IronFit Academia | Treine com orientação e evolução"
+    }
+  },
+  {
+    "sessao": "sess_1795809801285_nspbmx",
+    "tipo": "click",
+    "timestamp": 1795809804756,
+    "url": "file:///C:/Users/LabInfo/Desktop/ATV_04/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 0,
+      "y": 0,
+      "scrollY": 0,
+      "seletor": "a"
+    }
+  },
+  {
+    "sessao": "sess_1795809801285_nspbmx",
+    "tipo": "click",
+    "timestamp": 1795809829882,
+    "url": "file:///C:/Users/LabInfo/Desktop/ATV_04/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 329,
+      "y": 592,
+      "scrollY": 0,
+      "seletor": "div.section-inner"
+    }
+  },
+  {
+    "sessao": "sess_1795809801285_nspbmx",
+    "tipo": "click",
+    "timestamp": 1795809839538,
+    "url": "file:///C:/Users/LabInfo/Desktop/ATV_04/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 861,
+      "y": 98,
+      "scrollY": 0,
+      "seletor": "section#hero.hero"
+    }
+  },
+  {
+    "sessao": "sess_1795809801285_nspbmx",
+    "tipo": "click",
+    "timestamp": 1795809861138,
+    "url": "file:///C:/Users/LabInfo/Desktop/ATV_04/IronFit_Academia.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 663,
+      "y": 393,
+      "scrollY": 0,
+      "seletor": "section#hero.hero"
+    }
+  }
+]
